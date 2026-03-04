@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+rag_env/
+
+# Streamlit cache
+.streamlit/
+
+# FAISS index
+vector_db/
+
+# IDEs and editors
+.vscode/
+*.swp
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# dotenv
+.env
